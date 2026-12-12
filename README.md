@@ -1,6 +1,6 @@
-# final_project
+# Final Project
 
-## project description
-## how to run it
-## data sources
+## Project Description
+## How to run it
+## Data sources
 ## AI use statement
