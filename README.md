@@ -17,4 +17,4 @@ I used AI to understand how to run it because I know what packages I want import
 
 When testing my code out, I did come across some errors like formatting how to load the data, which I quickly resolved. I also came across keyerrors regarding year and I resolved that by asking copilot. 
 
-However, overall, I had solid understanding of how to construct the code by mainly referencing the sixth chapter that talked about visualization because that is the main part of my project.
+Overall, I had solid understanding of how to construct the code by mainly referencing the sixth chapter that talked about visualization because that is the main part of my project.
