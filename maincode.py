@@ -18,7 +18,7 @@ genre_movies["Genre"] = genre_movies["Genre"].str.strip()
 genre_movies["Decade"] = (genre_movies["Released_Year"] // 10) * 10
 
 # Make the dropdown boxes
-decade = st.selectbox("Decade", sorted(genre_movies["Decade"].unique()))
+decade = st.selectbox("Decade", sorted(genre_movies["Decade"].dropna().astype(int).unique()))
 genre = st.selectbox("Genre", sorted(genre_movies["Genre"].unique()))
 
 # Filter movies by the selected decade and genre.
