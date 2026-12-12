@@ -27,6 +27,10 @@ results = genre_movies[
     (genre_movies["Genre"] == genre)
 ]
 
+# Show average rating for the selected decade and genre
+average_rating = results["IMDB_Rating"].mean()
+st.metric("Average IMDb Rating", round(average_rating, 2))
+
 # Scatterplot
 fig = px.scatter(results, 
                  x="Series_Title", 
