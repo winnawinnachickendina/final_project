@@ -34,5 +34,5 @@ fig = px.scatter(results,
                  title="IMDb Ratings")
 st.plotly_chart(fig)
 
-# Results
+# Results as a table
 st.write(results)
