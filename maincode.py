@@ -16,7 +16,6 @@ genre_movies["Genre"] = genre_movies["Genre"].str.split(",")
 genre_movies = genre_movies.explode("Genre")
 genre_movies["Genre"] = genre_movies["Genre"].str.strip()
 genre_movies["Decade"] = (genre_movies["Released_Year"] // 10) * 10
-movies = movies.dropna(subset=["Series_Title", "Year", "Genre", "IMDB_Rating"])
 
 # Make the dropdown boxes
 decade = st.selectbox("Decade", sorted(genre_movies["Decade"].unique()))
