@@ -4,7 +4,7 @@
 I love watching movies and I like learning about them, so I decided to make my project about them. I liked how we worked with an IMDb dataset briefly in class and wanted to work more with this topic, so I have decided to make my project based on another IMDb dataset that I found on this website called Kaggle. This interests me because I want to know more about the highly ranked movies over time and so this project is just for my own knowledge as well, so I can find my next watches after I code this. I used Streamlit to display the outputs in an interactive way for the user. The user would be able to choose a decade and genre as the input. Then, my project would output the average rating of the movies given the criteria chosen, a scatterplot of the ratings of the individual movies, and the table that shows the same data underneath it.
 
 ## How to run it
-From the project directory, install the required packages:
+To be able to run my project, you would have to install the required packages:
 
 ```bash
 python -m pip install pandas streamlit plotly
